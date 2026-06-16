@@ -1,0 +1,229 @@
+{
+    "id": "mod_01",
+    "type": "module",
+    "name": "Electrical Systems",
+    "metadata": {
+        "module_id": "mod_01",
+        "module_objective": "0"
+    },
+    "children": [
+        {
+            "id": "obj_01",
+            "type": "objective",
+            "name": "describe timers and basic timing functions",
+            "metadata": {
+                "description": "Initial system objective."
+            },
+            "children": [
+                {
+                    "id": "note_01",
+                    "type": "note",
+                    "name": "describe timers and basic timing functions - Segment 01",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "describe timers and basic timing functions",
+                        "text_content": "Using timers for automatic control of systems, classifications include: spring-wound interval timers, mechanical and electronic time switches, and timing relays.",
+                        "tag": "",
+                        "raw_source_text": "Using timers for automatic control of a systems classifications include: spring-wound interval timers, mechanical and electronic time switches, and timing relays"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_02",
+                    "type": "note",
+                    "name": "describe timers and basic timing functions - Segment 02",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "describe timers and basic timing functions",
+                        "text_content": "Spring Wound Interval Timers.\n\nThese timers are often used as wall switches.\nThey operate on a time-on interval.\nTo activate, a dial is turned to tighten a spring, which then presses contacts closed.\nA significant disadvantage is that they are inaccurate.",
+                        "tag": "",
+                        "raw_source_text": "Spring Wound interval Timers\n    Spring Wound interval timers\n\t\t\t\tused as wall switches\n\t\t\t\t\ttime-on interval\n\t\t\t\t\tdial turned to tighten spring, contacts pressed closed\n\n\t\t\t\tcons - inaccurate"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_03",
+                    "type": "note",
+                    "name": "describe timers and basic timing functions - Segment 03",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "describe timers and basic timing functions",
+                        "text_content": "Mechanical and Electric Time Switches.\n\nThey use cams or small clock motors which trip mechanisms adjustable. An electronic clock controls contacts. The advantage is that they are more accurate.",
+                        "tag": "",
+                        "raw_source_text": "\t\t\tMechanical and Electric Time Switches\n\t\t\t\tUSE cams/ small clock motors WHICH \n\t\t\t\ttrip mechanisms adj.\n\t\t\t\telectronic clock CONTROLS contacts\n\t\t\t\tadvantage  is that they are more accurate"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_04",
+                    "type": "note",
+                    "name": "describe timers and basic timing functions - Segment 04",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "describe timers and basic timing functions",
+                        "text_content": "Timing Relays.\nThey offer precision and versatility.\n\nTimed operation can be controlled in several ways:\npneumatically,\ndashpot,\nor electronically.\n\nTimed contacts include normally open, also known as En Oh See, or normally closed, also known as En See See, and instantaneous contacts.\nInstantaneous contacts instantaneous contacts.\nThese relays should have adjustable time delays.",
+                        "tag": "",
+                        "raw_source_text": "\t\t\tTiming Relays\n\t\t\t\tprecision, versatility\n\n\t\t\t\tTimed Operation Controlled:\n\t\t\t\t\tpneumatically\n\t\t\t\t\tdashpot\n\t\t\t\t\telectronically\n\n\t\t\t\t\ttimed contacts: NO(also NOC) or NC(also NCC) and IC\n\t\t\t\t\t\tIC instantaneous contacts\n\t\t\t\t\tshould have adjustable time delays"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_05",
+                    "type": "note",
+                    "name": "describe timers and basic timing functions - Segment 05",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "describe timers and basic timing functions",
+                        "text_content": "Interval contacts, instantaneous contacts. These can be normally open instantaneous contacts, or normally closed instantaneous contacts.\n\nUse story.\nContacts that change state instantly when the coil is energized. They revert to their normal state after a time delay, which begins from when the coil was energized. Once reverted, the contacts remain in this state.\nEnd of story.",
+                        "tag": "",
+                        "raw_source_text": "\tINTERVAL CONTACTS (IC) NO-IC OR NC-IC\n\t\tUSE STORY\n\t\t\tCONTACTS THAT CHANGE STATE INSTANTLY (COIL ENERGIZED)\n\t\t\tREVERT TO NORMAL STATE AFTER TIME DELAY (FROM COIL ENERGIZED)\n\t\t\tONCE REVERTED - the contacts remain in this state - \n\t\tEND OF STORY"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_06",
+                    "type": "note",
+                    "name": "describe timers and basic timing functions - Segment 06",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "describe timers and basic timing functions",
+                        "text_content": "Basic Timing Functions: time delay on energization, time delay on de-energization, Interval, one-shot, and repeat cycle timing.",
+                        "tag": "",
+                        "raw_source_text": "\n\t\t\tBasic Timing Functions:\n\t\t\t\tTDOE\n\t\t\t\tTDOD\n\t\t\t\tInterval\n\t\t\t\tone-shot\n\t\t\t\trepeat cycle timing"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_07",
+                    "type": "note",
+                    "name": "describe timers and basic timing functions - Segment 07",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "describe timers and basic timing functions",
+                        "text_content": "Time delay on energization:\nChange state from the normal state after a time delay, from when the coil is energized.\n\nUse story:\nOn coil energization:\nThe timer starts.\nIt times out.\nThe contacts change.\n\nOn coil de-energization:\nThe coil releases, and the contacts also revert.",
+                        "tag": "",
+                        "raw_source_text": "\n\t\t\tTDOE (TIME DELAY ON  ENERGIZATION)\n\t\t\t\tCHANGE STATE (FROM NORMAL STATE) AFTER A TIME DELAY (FROM WHEN THE COIL IS ENERGIZED)\n\t\t\t\tUSE STORY:\n\t\t\t\t\tON COIL ENERGIZATION:\n\t\t\t\t\t\tTIMER STARTS\n\t\t\t\t\t\t\tTIMES OUT - \n\t\t\t\t\t\t\t\tCONTACTS CHANGE\n\t\t\t\t\tON COIL DE-ENERGIZATION:\n\t\t\t\t\t\tCOIL RELEASES (CONTACTS ALSO REVERT)\n\t\t\t\tEND "
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_08",
+                    "type": "note",
+                    "name": "describe timers and basic timing functions - Segment 08",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "describe timers and basic timing functions",
+                        "text_content": "Time delay on de-energization.\nAlso known as: off-delay.\nRequires: a maintained emergency stop button when controlling motors.\nIt is code; the emergency stop is upstream of the time delay on de-energization contacts.\n\nHere is a use story:\nWhen the coil is energized,\nnormally open contacts close and normally closed contacts open.\nWhen the coil is de-energized,\nthe timer starts.\nIt times out,\nand the contacts change back to normal.",
+                        "tag": "",
+                        "raw_source_text": "\n\t\t\t\t\t\tTDOD (TIME DELAY ON DE-ENERGIZATION)\n\t\t\t\talso known as: off-delay\n\t\t\t\trequires: MAINTAINED EMERGENCY STOP button when controlling motors\n\t\t\t\t\t\t\t-it\u2019s code, the emergency stop is upstream of the TDOD contacts.\n\t\t\t\tUSE STORY:\n\t\t\t\tCOIL IS ENERGIZED\n\t\t\t\t\tNO CONTACTS CLOSE AND NC CONTACTS OPEN\n\t\t\t\t\tCOIL IS DE-ENERGIZED\n\t\t\t\t\t\tTIIMER STARTS\n\t\t\t\t\t\t\tTIMES OUT\n\t\t\t\t\t\t\t\tCONTACTS CHANGE BACK TO NORMAL\n\t\t\t\tEND\n "
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_09",
+                    "type": "note",
+                    "name": "describe timers and basic timing functions - Segment 09",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "describe timers and basic timing functions",
+                        "text_content": "One-shot timing.\nUse an extra terminal to receive a start or initial signal.\nThe relay coil is energized continuously.\nYet, contacts change only on signal.\nThe start might be a push-button, or another pilot device, for example, a limit switch or pressure switch.\n\nHere is a story.\nImagine a drill press.\nA one-shot is activated by a push button.\nEvent: oil sprays on the drill bit, and it starts.\nThe timer has started.\nTime out.\nIt stops spraying oil.\nEvent over.",
+                        "tag": "",
+                        "raw_source_text": "\n\tONE-SHOT TIMING\n\t\tUSE EXTRA TERMINAL TO RECEIVE START OR INITIAL SIGNAL\n\t\t\tRELAY COIL IS ENERGIZED CONTINUOUSLY \n\t\t\t\tYET: CONTACTS CHANGE ONLY ON SIGNAL\n\t\t\tSTART MIGHT BE A PUSH-BUTTON - OR ANOTHER PILOT DEVICE\n\t\t\t\tEX. LIMIT SWITCH OR PRESSURE SWITCH\n\t\t\tSTORY:\n\t\t\t\tDRILL PRESS\n\t\t\t\t\tONE-SHOT ACTIVATED BY PUSH BUTTON\n\t\t\t\t\t\tEVENT: SPRAYS - OIL ON DRILL BIT: STARTS\n\t\t\t\t\t\tTIMER HAS STARTED:\n\t\t\t\t\t\tTIME OUT -\n\t\t\t\t\t\tSTOPS SPRAYING OIL\n\t\t\t\t\t\tEVENT OVER\n "
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_10",
+                    "type": "note",
+                    "name": "describe timers and basic timing functions - Segment 10",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "describe timers and basic timing functions",
+                        "text_content": "Repeat cycle timing.\n\nOn-off cycle for timed contacts.\n\nOn off cycle starts on either of:\nRelay coil energization.\nStart signal to terminal.\n\nDuring cycle:",
+                        "tag": "",
+                        "raw_source_text": "\n\n\t\tREPEAT CYCLE TIMING\n\t\t\tON-OFF CYCLE FOR TIMED CONTACTS\n\t\t\t\t\tON/OFF CYCLE STARTS ON EITHER OF\n\t\t\t\t\t\t\tRELAY COIL ENERGERGIZATION\n\t\t\t\t\t\t\tSTART SIGNAL TO TERMINAL\n\t\t\t\t\tDURING CYCLE:\n "
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_11",
+                    "type": "note",
+                    "name": "describe timers and basic timing functions - Segment 11",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "describe timers and basic timing functions",
+                        "text_content": "Repeat cycle timing. On-off cycle for timed contacts. The on-off cycle starts on either relay coil energization, or a start signal to a terminal.\n\nDuring the cycle, the relay may change the state of the contacts at the beginning or end of a cycle.\n\nState sequence. The relay starts in a normal state. In a do-while-true loop, contacts change state, which might have an on-period or a changed-state period. The timing function begins when the relay coil is energized, cycling the contacts from changed back to normal. The relay then returns to its normal state, which might have an off-period or a normal-state period.",
+                        "tag": "",
+                        "raw_source_text": "\n\nRepeat cycle timing. On-off cycle for timed contacts. The on-off cycle starts on either relay coil energization or a start signal to a terminal. \n\nDuring the cycle, the relay may change the state of the contacts at the beginning or end of a cycle. \n\nState sequence. Relay starts in normal state. Do while true loop: contacts change state, which might have an on-period or a changed-state period. The timing function begins when the relay coil is energized, cycling the contacts from changed back to normal. The relay then returns to its normal state, which might have an off-period or a normal-state period. \n\n\n "
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_12",
+                    "type": "note",
+                    "name": "describe timers and basic timing functions - Segment 12",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "describe timers and basic timing functions",
+                        "text_content": "Multi-function timing relays.\n\nThese relays support varying timing functions.\n\nThe names of these functions include:\nOn-delay,\nInterval,\nOff-delay,\nOne-shot,\nFlasher off first,\nFlasher on first,\nOn-off delay,\nOne-shot falling edge,\nWatchdog,\nand Triggered on delay.",
+                        "tag": "",
+                        "raw_source_text": "\n\t\t\t\tMULTI-FUNCTION - TIMING RELAYS:\n\t\t\t\t\tSUPPORT VARYING TIMING FUNCTIONS:\n\t\t\t\t\t\tNAMES OF FUNCTIONS:\n\t\t\t\t\t\t\tON-DELAY\n\t\t\t\t\t\t\tINTERVAL\n\t\t\t\t\t\t\tOFF-DELAY\n\t\t\t\t\t\t\tONE-SHOT\n\t\t\t\t\t\t\tFLASHER-OFF 1ST\n\t\t\t\t\t\t\tFLASHER-ON 1ST\n\t\t\t\t\t\t\tON/OFF DELAY\n\t\t\t\t\t\t\t1-SHOT FALLING EDGE\n\t\t\t\t\t\t\tWATCHDOG\n\t\t\t\t\t\t\tTRIG. ON DELAY\n\n "
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_13",
+                    "type": "note",
+                    "name": "describe timers and basic timing functions - Segment 13",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "describe timers and basic timing functions",
+                        "text_content": "Watchdog timing. This is a safety monitoring function. The timing relay expects a continuous or periodic heartbeat signal at its control terminal. If the signal is received within the preset time window, the timer resets its clock, and the system continues running normally.\n\nHere is a story. A main controller is monitoring a critical system loop. If a system lock-up or fault occurs, the periodic heartbeat signal stops. The watchdog timer fails to receive the signal, times out, and immediately activates its contacts to trip the circuit offline or trigger an emergency alarm. Event over.",
+                        "tag": "",
+                        "raw_source_text": "\nWatchdog timing. Safety monitoring function. The timing relay expects a continuous or periodic heartbeat signal at its control terminal. If the signal is received within the preset time window, the timer resets its clock and the system continues running normally. \n\nStory. Main controller monitoring a critical system loop. If a system lock-up or fault occurs, the periodic heartbeat signal stops. The watchdog timer fails to receive the signal, times out, and immediately activates its contacts to trip the circuit offline or trigger an emergency alarm. Event over.\n "
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_14",
+                    "type": "note",
+                    "name": "describe timers and basic timing functions - Segment 14",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "describe timers and basic timing functions",
+                        "text_content": "Reset Terminals. These are companion terminals to the start terminal. An 'on' signal will reset the time. This can be done manually, such as with a dead man's switch, automatically, or via a pilot signal.",
+                        "tag": "",
+                        "raw_source_text": "\n\t\t\t\tRESET TERMINALS\n\t\t\t\t\tCOMPANION TO START TERMINAL\n\t\t\t\t\t\t\t-ON SIGNAL -  RESET THE TIME (MANUAL (DEAD MANS SWITCH) AUTOMATIC  PILOT)\n "
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_15",
+                    "type": "note",
+                    "name": "describe timers and basic timing functions - Segment 15",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "describe timers and basic timing functions",
+                        "text_content": "Reset terminals. These function as a companion to the start terminal. On a received input signal, it will instantly reset the time function, which can be triggered manually by a dead-man's switch, automatically, or via a pilot device.\n\nState logic sequence. The contacts change state, which might have an on-period or a changed-state period. The timing function begins when the relay coil is energized, cycling the contacts from a changed state back to a normal state. The relay then remains in its normal state, which might have an off-period or a normal-state period.",
+                        "tag": "",
+                        "raw_source_text": "\nReset terminals. These function as a companion to the start terminal. On a received input signal, it will instantly reset the time function, which can be triggered manually by a dead-man's switch, automatically, or via a pilot device. \n\nState logic sequence. The contacts change state, which might have an on-period or a changed-state period. The timing function begins when the relay coil is energized, cycling the contacts from a changed state back to a normal state. The relay then remains in its normal state, which might have an off-period or a normal-state period.\n "
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_16",
+                    "type": "note",
+                    "name": "describe timers and basic timing functions - Segment 16",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "describe timers and basic timing functions",
+                        "text_content": "Dave talks funny.",
+                        "tag": "",
+                        "raw_source_text": "\ndave talks funny\n "
+                    },
+                    "children": []
+                }
+            ]
+        }
+    ]
+}
