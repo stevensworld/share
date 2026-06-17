@@ -10,7 +10,7 @@
         {
             "id": "obj_01",
             "type": "objective",
-            "name": "describe timers and basic timing functions",
+            "name": "Objective 1",
             "metadata": {
                 "description": "Initial system objective."
             },
@@ -18,208 +18,312 @@
                 {
                     "id": "note_01",
                     "type": "note",
-                    "name": "describe timers and basic timing functions - Segment 01",
+                    "name": "Objective 1 - Segment 01",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "describe timers and basic timing functions",
-                        "text_content": "Using timers for automatic control of systems, classifications include: spring-wound interval timers, mechanical and electronic time switches, and timing relays.",
+                        "topic": "Objective 1",
+                        "text_content": "Information found in specifications forms a part of a legal contract between the parties involved.",
                         "tag": "",
-                        "raw_source_text": "Using timers for automatic control of a systems classifications include: spring-wound interval timers, mechanical and electronic time switches, and timing relays"
+                        "raw_source_text": "\ninformation found in specifications forms a part of a legal contract between the parties involved.\n "
                     },
                     "children": []
                 },
                 {
                     "id": "note_02",
                     "type": "note",
-                    "name": "describe timers and basic timing functions - Segment 02",
+                    "name": "Objective 1 - Segment 02",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "describe timers and basic timing functions",
-                        "text_content": "Spring Wound Interval Timers.\n\nThese timers are often used as wall switches.\nThey operate on a time-on interval.\nTo activate, a dial is turned to tighten a spring, which then presses contacts closed.\nA significant disadvantage is that they are inaccurate.",
+                        "topic": "Objective 1",
+                        "text_content": "Specifications tell how the work is to be done.",
                         "tag": "",
-                        "raw_source_text": "Spring Wound interval Timers\n    Spring Wound interval timers\n\t\t\t\tused as wall switches\n\t\t\t\t\ttime-on interval\n\t\t\t\t\tdial turned to tighten spring, contacts pressed closed\n\n\t\t\t\tcons - inaccurate"
+                        "raw_source_text": "\nspecifications tell how the work is to be done\n "
                     },
                     "children": []
                 },
                 {
                     "id": "note_03",
                     "type": "note",
-                    "name": "describe timers and basic timing functions - Segment 03",
+                    "name": "Objective 1 - Segment 03",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "describe timers and basic timing functions",
-                        "text_content": "Mechanical and Electric Time Switches.\n\nThey use cams or small clock motors which trip mechanisms adjustable. An electronic clock controls contacts. The advantage is that they are more accurate.",
+                        "topic": "Objective 1",
+                        "text_content": "Prints show where it is to be done.",
                         "tag": "",
-                        "raw_source_text": "\t\t\tMechanical and Electric Time Switches\n\t\t\t\tUSE cams/ small clock motors WHICH \n\t\t\t\ttrip mechanisms adj.\n\t\t\t\telectronic clock CONTROLS contacts\n\t\t\t\tadvantage  is that they are more accurate"
+                        "raw_source_text": "\nprints show where it is to be done.\n "
                     },
                     "children": []
                 },
                 {
                     "id": "note_04",
                     "type": "note",
-                    "name": "describe timers and basic timing functions - Segment 04",
+                    "name": "Objective 1 - Segment 04",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "describe timers and basic timing functions",
-                        "text_content": "Timing Relays.\nThey offer precision and versatility.\n\nTimed operation can be controlled in several ways:\npneumatically,\ndashpot,\nor electronically.\n\nTimed contacts include normally open, also known as En Oh See, or normally closed, also known as En See See, and instantaneous contacts.\nInstantaneous contacts instantaneous contacts.\nThese relays should have adjustable time delays.",
+                        "topic": "Objective 1",
+                        "text_content": "The information in specifications and prints is intended to enhance and supplement, not overlap.",
                         "tag": "",
-                        "raw_source_text": "\t\t\tTiming Relays\n\t\t\t\tprecision, versatility\n\n\t\t\t\tTimed Operation Controlled:\n\t\t\t\t\tpneumatically\n\t\t\t\t\tdashpot\n\t\t\t\t\telectronically\n\n\t\t\t\t\ttimed contacts: NO(also NOC) or NC(also NCC) and IC\n\t\t\t\t\t\tIC instantaneous contacts\n\t\t\t\t\tshould have adjustable time delays"
+                        "raw_source_text": "\nthe information in specifications and prints is intended to enhance and supplement - not overlap\n "
                     },
                     "children": []
                 },
                 {
                     "id": "note_05",
                     "type": "note",
-                    "name": "describe timers and basic timing functions - Segment 05",
+                    "name": "Objective 1 - Segment 05",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "describe timers and basic timing functions",
-                        "text_content": "Interval contacts, instantaneous contacts. These can be normally open instantaneous contacts, or normally closed instantaneous contacts.\n\nUse story.\nContacts that change state instantly when the coil is energized. They revert to their normal state after a time delay, which begins from when the coil was energized. Once reverted, the contacts remain in this state.\nEnd of story.",
+                        "topic": "Objective 1",
+                        "text_content": "Construction Specifications Institute MasterFormat.",
                         "tag": "",
-                        "raw_source_text": "\tINTERVAL CONTACTS (IC) NO-IC OR NC-IC\n\t\tUSE STORY\n\t\t\tCONTACTS THAT CHANGE STATE INSTANTLY (COIL ENERGIZED)\n\t\t\tREVERT TO NORMAL STATE AFTER TIME DELAY (FROM COIL ENERGIZED)\n\t\t\tONCE REVERTED - the contacts remain in this state - \n\t\tEND OF STORY"
+                        "raw_source_text": "\ncontruction specifications institute masterformat\n "
                     },
                     "children": []
                 },
                 {
                     "id": "note_06",
                     "type": "note",
-                    "name": "describe timers and basic timing functions - Segment 06",
+                    "name": "Objective 1 - Segment 06",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "describe timers and basic timing functions",
-                        "text_content": "Basic Timing Functions: time delay on energization, time delay on de-energization, Interval, one-shot, and repeat cycle timing.",
+                        "topic": "Objective 1",
+                        "text_content": "Specifications are written to solidify how, where, when, type, and requirements of work.",
                         "tag": "",
-                        "raw_source_text": "\n\t\t\tBasic Timing Functions:\n\t\t\t\tTDOE\n\t\t\t\tTDOD\n\t\t\t\tInterval\n\t\t\t\tone-shot\n\t\t\t\trepeat cycle timing"
+                        "raw_source_text": "\nspecifications are written to solidifty how, where, when, type and requirements of work\n "
                     },
                     "children": []
                 },
                 {
                     "id": "note_07",
                     "type": "note",
-                    "name": "describe timers and basic timing functions - Segment 07",
+                    "name": "Objective 1 - Segment 07",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "describe timers and basic timing functions",
-                        "text_content": "Time delay on energization:\nChange state from the normal state after a time delay, from when the coil is energized.\n\nUse story:\nOn coil energization:\nThe timer starts.\nIt times out.\nThe contacts change.\n\nOn coil de-energization:\nThe coil releases, and the contacts also revert.",
+                        "topic": "Objective 1",
+                        "text_content": "Legal and insurance documents, who supplies equipment and materials, quality of work, installation methods, when drawings are needed, test requirements, environmental conditions, allowances for future needs.",
                         "tag": "",
-                        "raw_source_text": "\n\t\t\tTDOE (TIME DELAY ON  ENERGIZATION)\n\t\t\t\tCHANGE STATE (FROM NORMAL STATE) AFTER A TIME DELAY (FROM WHEN THE COIL IS ENERGIZED)\n\t\t\t\tUSE STORY:\n\t\t\t\t\tON COIL ENERGIZATION:\n\t\t\t\t\t\tTIMER STARTS\n\t\t\t\t\t\t\tTIMES OUT - \n\t\t\t\t\t\t\t\tCONTACTS CHANGE\n\t\t\t\t\tON COIL DE-ENERGIZATION:\n\t\t\t\t\t\tCOIL RELEASES (CONTACTS ALSO REVERT)\n\t\t\t\tEND "
+                        "raw_source_text": "\nlegal and insurance docs, who supplies equipment and materials, quality of work, installation methods, when drawings are needed, test requirements, environmental conditions, allowances for future needs.\n "
                     },
                     "children": []
                 },
                 {
                     "id": "note_08",
                     "type": "note",
-                    "name": "describe timers and basic timing functions - Segment 08",
+                    "name": "Objective 1 - Segment 08",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "describe timers and basic timing functions",
-                        "text_content": "Time delay on de-energization.\nAlso known as: off-delay.\nRequires: a maintained emergency stop button when controlling motors.\nIt is code; the emergency stop is upstream of the time delay on de-energization contacts.\n\nHere is a use story:\nWhen the coil is energized,\nnormally open contacts close and normally closed contacts open.\nWhen the coil is de-energized,\nthe timer starts.\nIt times out,\nand the contacts change back to normal.",
+                        "topic": "Objective 1",
+                        "text_content": "Types of materials, color of materials, fixtures, and specifications are used to communicate the material to the builders.",
                         "tag": "",
-                        "raw_source_text": "\n\t\t\t\t\t\tTDOD (TIME DELAY ON DE-ENERGIZATION)\n\t\t\t\talso known as: off-delay\n\t\t\t\trequires: MAINTAINED EMERGENCY STOP button when controlling motors\n\t\t\t\t\t\t\t-it\u2019s code, the emergency stop is upstream of the TDOD contacts.\n\t\t\t\tUSE STORY:\n\t\t\t\tCOIL IS ENERGIZED\n\t\t\t\t\tNO CONTACTS CLOSE AND NC CONTACTS OPEN\n\t\t\t\t\tCOIL IS DE-ENERGIZED\n\t\t\t\t\t\tTIIMER STARTS\n\t\t\t\t\t\t\tTIMES OUT\n\t\t\t\t\t\t\t\tCONTACTS CHANGE BACK TO NORMAL\n\t\t\t\tEND\n "
+                        "raw_source_text": "\ntypes of materials, color of materials, fixtures, specificatiois are used to communicate thie material to the builders. "
                     },
                     "children": []
                 },
                 {
                     "id": "note_09",
                     "type": "note",
-                    "name": "describe timers and basic timing functions - Segment 09",
+                    "name": "Objective 1 - Segment 09",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "describe timers and basic timing functions",
-                        "text_content": "One-shot timing.\nUse an extra terminal to receive a start or initial signal.\nThe relay coil is energized continuously.\nYet, contacts change only on signal.\nThe start might be a push-button, or another pilot device, for example, a limit switch or pressure switch.\n\nHere is a story.\nImagine a drill press.\nA one-shot is activated by a push button.\nEvent: oil sprays on the drill bit, and it starts.\nThe timer has started.\nTime out.\nIt stops spraying oil.\nEvent over.",
+                        "topic": "Objective 1",
+                        "text_content": "For smaller projects, this information can be found on the blueprints.",
                         "tag": "",
-                        "raw_source_text": "\n\tONE-SHOT TIMING\n\t\tUSE EXTRA TERMINAL TO RECEIVE START OR INITIAL SIGNAL\n\t\t\tRELAY COIL IS ENERGIZED CONTINUOUSLY \n\t\t\t\tYET: CONTACTS CHANGE ONLY ON SIGNAL\n\t\t\tSTART MIGHT BE A PUSH-BUTTON - OR ANOTHER PILOT DEVICE\n\t\t\t\tEX. LIMIT SWITCH OR PRESSURE SWITCH\n\t\t\tSTORY:\n\t\t\t\tDRILL PRESS\n\t\t\t\t\tONE-SHOT ACTIVATED BY PUSH BUTTON\n\t\t\t\t\t\tEVENT: SPRAYS - OIL ON DRILL BIT: STARTS\n\t\t\t\t\t\tTIMER HAS STARTED:\n\t\t\t\t\t\tTIME OUT -\n\t\t\t\t\t\tSTOPS SPRAYING OIL\n\t\t\t\t\t\tEVENT OVER\n "
+                        "raw_source_text": "\nfor smaller projects this information can be found on the blue prints\n"
                     },
                     "children": []
                 },
                 {
                     "id": "note_10",
                     "type": "note",
-                    "name": "describe timers and basic timing functions - Segment 10",
+                    "name": "Objective 1 - Segment 10",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "describe timers and basic timing functions",
-                        "text_content": "Repeat cycle timing.\n\nOn-off cycle for timed contacts.\n\nOn off cycle starts on either of:\nRelay coil energization.\nStart signal to terminal.\n\nDuring cycle:",
+                        "topic": "Objective 1",
+                        "text_content": "Describe the organization of specifications.",
                         "tag": "",
-                        "raw_source_text": "\n\n\t\tREPEAT CYCLE TIMING\n\t\t\tON-OFF CYCLE FOR TIMED CONTACTS\n\t\t\t\t\tON/OFF CYCLE STARTS ON EITHER OF\n\t\t\t\t\t\t\tRELAY COIL ENERGERGIZATION\n\t\t\t\t\t\t\tSTART SIGNAL TO TERMINAL\n\t\t\t\t\tDURING CYCLE:\n "
+                        "raw_source_text": "\ndescribe the organization of specifications\n"
                     },
                     "children": []
                 },
                 {
                     "id": "note_11",
                     "type": "note",
-                    "name": "describe timers and basic timing functions - Segment 11",
+                    "name": "Objective 1 - Segment 11",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "describe timers and basic timing functions",
-                        "text_content": "Repeat cycle timing. On-off cycle for timed contacts. The on-off cycle starts on either relay coil energization, or a start signal to a terminal.\n\nDuring the cycle, the relay may change the state of the contacts at the beginning or end of a cycle.\n\nState sequence. The relay starts in a normal state. In a do-while-true loop, contacts change state, which might have an on-period or a changed-state period. The timing function begins when the relay coil is energized, cycling the contacts from changed back to normal. The relay then returns to its normal state, which might have an off-period or a normal-state period.",
+                        "topic": "Objective 1",
+                        "text_content": "MasterFormat includes fifty divisions.",
                         "tag": "",
-                        "raw_source_text": "\n\nRepeat cycle timing. On-off cycle for timed contacts. The on-off cycle starts on either relay coil energization or a start signal to a terminal. \n\nDuring the cycle, the relay may change the state of the contacts at the beginning or end of a cycle. \n\nState sequence. Relay starts in normal state. Do while true loop: contacts change state, which might have an on-period or a changed-state period. The timing function begins when the relay coil is energized, cycling the contacts from changed back to normal. The relay then returns to its normal state, which might have an off-period or a normal-state period. \n\n\n "
+                        "raw_source_text": "\nmasterformat includes 50 divisions\n"
                     },
                     "children": []
                 },
                 {
                     "id": "note_12",
                     "type": "note",
-                    "name": "describe timers and basic timing functions - Segment 12",
+                    "name": "Objective 1 - Segment 12",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "describe timers and basic timing functions",
-                        "text_content": "Multi-function timing relays.\n\nThese relays support varying timing functions.\n\nThe names of these functions include:\nOn-delay,\nInterval,\nOff-delay,\nOne-shot,\nFlasher off first,\nFlasher on first,\nOn-off delay,\nOne-shot falling edge,\nWatchdog,\nand Triggered on delay.",
+                        "topic": "Objective 1",
+                        "text_content": "Divisions have a standardized order.",
                         "tag": "",
-                        "raw_source_text": "\n\t\t\t\tMULTI-FUNCTION - TIMING RELAYS:\n\t\t\t\t\tSUPPORT VARYING TIMING FUNCTIONS:\n\t\t\t\t\t\tNAMES OF FUNCTIONS:\n\t\t\t\t\t\t\tON-DELAY\n\t\t\t\t\t\t\tINTERVAL\n\t\t\t\t\t\t\tOFF-DELAY\n\t\t\t\t\t\t\tONE-SHOT\n\t\t\t\t\t\t\tFLASHER-OFF 1ST\n\t\t\t\t\t\t\tFLASHER-ON 1ST\n\t\t\t\t\t\t\tON/OFF DELAY\n\t\t\t\t\t\t\t1-SHOT FALLING EDGE\n\t\t\t\t\t\t\tWATCHDOG\n\t\t\t\t\t\t\tTRIG. ON DELAY\n\n "
+                        "raw_source_text": "\ndivisions have a standardized order\n"
                     },
                     "children": []
                 },
                 {
                     "id": "note_13",
                     "type": "note",
-                    "name": "describe timers and basic timing functions - Segment 13",
+                    "name": "Objective 1 - Segment 13",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "describe timers and basic timing functions",
-                        "text_content": "Watchdog timing. This is a safety monitoring function. The timing relay expects a continuous or periodic heartbeat signal at its control terminal. If the signal is received within the preset time window, the timer resets its clock, and the system continues running normally.\n\nHere is a story. A main controller is monitoring a critical system loop. If a system lock-up or fault occurs, the periodic heartbeat signal stops. The watchdog timer fails to receive the signal, times out, and immediately activates its contacts to trip the circuit offline or trigger an emergency alarm. Event over.",
+                        "topic": "Objective 1",
+                        "text_content": "Related units of information form sections within divisions.",
                         "tag": "",
-                        "raw_source_text": "\nWatchdog timing. Safety monitoring function. The timing relay expects a continuous or periodic heartbeat signal at its control terminal. If the signal is received within the preset time window, the timer resets its clock and the system continues running normally. \n\nStory. Main controller monitoring a critical system loop. If a system lock-up or fault occurs, the periodic heartbeat signal stops. The watchdog timer fails to receive the signal, times out, and immediately activates its contacts to trip the circuit offline or trigger an emergency alarm. Event over.\n "
+                        "raw_source_text": "\nrelated units of information form sections within divisions\n"
                     },
                     "children": []
                 },
                 {
                     "id": "note_14",
                     "type": "note",
-                    "name": "describe timers and basic timing functions - Segment 14",
+                    "name": "Objective 1 - Segment 14",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "describe timers and basic timing functions",
-                        "text_content": "Reset Terminals. These are companion terminals to the start terminal. An 'on' signal will reset the time. This can be done manually, such as with a dead man's switch, automatically, or via a pilot signal.",
+                        "topic": "Objective 1",
+                        "text_content": "Know the facility services group.",
                         "tag": "",
-                        "raw_source_text": "\n\t\t\t\tRESET TERMINALS\n\t\t\t\t\tCOMPANION TO START TERMINAL\n\t\t\t\t\t\t\t-ON SIGNAL -  RESET THE TIME (MANUAL (DEAD MANS SWITCH) AUTOMATIC  PILOT)\n "
+                        "raw_source_text": "\nknow the facility services group.\n"
                     },
                     "children": []
                 },
                 {
                     "id": "note_15",
                     "type": "note",
-                    "name": "describe timers and basic timing functions - Segment 15",
+                    "name": "Objective 1 - Segment 15",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "describe timers and basic timing functions",
-                        "text_content": "Reset terminals. These function as a companion to the start terminal. On a received input signal, it will instantly reset the time function, which can be triggered manually by a dead-man's switch, automatically, or via a pilot device.\n\nState logic sequence. The contacts change state, which might have an on-period or a changed-state period. The timing function begins when the relay coil is energized, cycling the contacts from a changed state back to a normal state. The relay then remains in its normal state, which might have an off-period or a normal-state period.",
+                        "topic": "Objective 1",
+                        "text_content": "Division numbers:\nOne, general requirements.\nTwo, existing conditions.\nThree, concrete.\nFour, masonry.\nFive, metals.\nSix, wood, plastics, composites.\nSeven, thermal and moisture protection requirements.\nEight, openings.\nNine, finishes.\nTen, specialties.",
                         "tag": "",
-                        "raw_source_text": "\nReset terminals. These function as a companion to the start terminal. On a received input signal, it will instantly reset the time function, which can be triggered manually by a dead-man's switch, automatically, or via a pilot device. \n\nState logic sequence. The contacts change state, which might have an on-period or a changed-state period. The timing function begins when the relay coil is energized, cycling the contacts from a changed state back to a normal state. The relay then remains in its normal state, which might have an off-period or a normal-state period.\n "
+                        "raw_source_text": "\ndivision numbers: \none - general requirements\ntwo - existing conditions\nthree - concrete\nfour - masonry\nfive - metals\nsix - wood, plastics, composites\nseven - thermal and moisture protection requirements\neight - openings\nnine - finishes\nten - specialties\n"
                     },
                     "children": []
                 },
                 {
                     "id": "note_16",
                     "type": "note",
-                    "name": "describe timers and basic timing functions - Segment 16",
+                    "name": "Objective 1 - Segment 16",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "describe timers and basic timing functions",
-                        "text_content": "Dave talks funny.",
+                        "topic": "Objective 1",
+                        "text_content": "Eleven, equipment.\nTwelve, furnishings.\nThirteen, special construction.\nFourteen, conveying systems.\nTwenty-one, fire suppression.\nTwenty-two, plumbing.\nTwenty-three, heating, ventilation, and air conditioning.\nTwenty-five, integrated automation.\nTwenty-six, Electrical.",
                         "tag": "",
-                        "raw_source_text": "\ndave talks funny\n "
+                        "raw_source_text": "\neleven, equipment\ntwelve, furnishings\nthirteen, special construction\nfourteen, conveying systems\ntwenty one: fire suppression\ntwenty two: plumbing\ntwenty three: heating ventilation and air conditioning\ntwenty five: integrated automation\ntwenty six: Electrica\n"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_17",
+                    "type": "note",
+                    "name": "Objective 1 - Segment 17",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "Objective 1",
+                        "text_content": "Common electrical sections for division twenty six.",
+                        "tag": "",
+                        "raw_source_text": "\ncommon electrical section sections for division twenty six.\n"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_18",
+                    "type": "note",
+                    "name": "Objective 1 - Segment 18",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "Objective 1",
+                        "text_content": "Twenty six, zero one, operation and maintenance.\nTwenty six, zero five, common work results.\nTwenty six, zero six, schedules for electrical.\nTwenty six, zero nine, instrumentation and control for electrical systems.\nTwenty six, ten, medium voltage electrical distribution.\nTwenty six, twenty, low voltage electrical distribution.\nTwenty six, thirty, facility electrical power generating and storing equipment.\nTwenty six, forty, electrical protection.\nTwenty six, fifty, lighting.",
+                        "tag": "",
+                        "raw_source_text": "\ntwenty six - zero one operation and maintenence \ntwenty six - zero five common work results\ntwenty six - zero six schedules for electrical\ntwenty six - zero nine instrumentation and control for electrical systems\ntwenty six - ten medium voltage electrical distribution\ntwenty six - twenty low voltage electrical distribution\ntwenty six - thirty facility electrical power generating and storing equipment\ntwenty six - fourty electrical protection\ntwenty six - fifty lighting\n"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_19",
+                    "type": "note",
+                    "name": "Objective 1 - Segment 19",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "Objective 1",
+                        "text_content": "When locating items, use the numbers, which are the division numbers, within the table of contents to select a section. Pages are ordered with division, section, and subsections. Or, you can picture the three hyphenated numbers as: level one, Division; level two, Section; level three, Section.",
+                        "tag": "",
+                        "raw_source_text": "\nwhen locating items use the numbers which are the division numbers, within the table of contents to select a section. pages are ordered with division section and subsections or you can picture the three hyphenated numbers as level one: Division level two section, level three: section\n"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_20",
+                    "type": "note",
+                    "name": "Objective 1 - Segment 20",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "Objective 1",
+                        "text_content": "Sometimes, a third section delimiter is used. This would be for division, section, section, section, and the trailing section number will be two digits.",
+                        "tag": "",
+                        "raw_source_text": "\nSometime a third sectioin delimeter is used.  Division section section section - and trailing section number fill be two digits.\n"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_21",
+                    "type": "note",
+                    "name": "Objective 1 - Segment 21",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "Objective 1",
+                        "text_content": "A fourth delimeter, so five addressable components can trail as an alphanumeric value.",
+                        "tag": "",
+                        "raw_source_text": "\nA fourth delimeter so five addressible components - can trail as an alphanumeric value\n"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_22",
+                    "type": "note",
+                    "name": "Objective 1 - Segment 22",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "Objective 1",
+                        "text_content": "Alphanumeric numbers are used within working groups, are for internal use only.",
+                        "tag": "",
+                        "raw_source_text": "\nalphanumeric numbers are used within working groups, are for internal use only\n"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_23",
+                    "type": "note",
+                    "name": "Objective 1 - Segment 23",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "Objective 1",
+                        "text_content": "Each of the most specific sections are broken down into three parts: articles, paragraphs, and sub-paragraphs.",
+                        "tag": "",
+                        "raw_source_text": "\neach of the most specific sections are broken down into three parts, articles, paragraphs, and sub-paragraphs.\n"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_24",
+                    "type": "note",
+                    "name": "Objective 1 - Segment 24",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "Objective 1",
+                        "text_content": "For example, General, Product, Execution. General describes scope of work. While Product identifies types of material and its handling requirements, finally, execution describes how materials and components are to be installed and assembled.",
+                        "tag": "",
+                        "raw_source_text": "\nex: General, Product, Execution. General describes scope of work. While Product identifies types of material and it's handling requirements, finaly execution describes how materials and components are to be installed and assembled.\n"
                     },
                     "children": []
                 }
