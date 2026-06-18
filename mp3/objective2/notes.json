@@ -1,0 +1,164 @@
+{
+    "id": "mod_01",
+    "type": "module",
+    "name": "030205jdrawings and plans",
+    "metadata": {
+        "module_id": "mod_01",
+        "module_objective": "0"
+    },
+    "children": [
+        {
+            "id": "obj_01",
+            "type": "objective",
+            "name": "identify views and schedules found in drawings",
+            "metadata": {
+                "description": "Initial system objective."
+            },
+            "children": [
+                {
+                    "id": "note_01",
+                    "type": "note",
+                    "name": "identify views and schedules found in drawings - Segment 01",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "For each type of drawing, there is a default scale.\n\nArchitectural drawings:\nSite plan asterisk, scale is one to two hundred to one to four hundred.\nFloor plan plus, scale is one to one hundred.\nElevations, scale is one to one hundred.\nBuilding sections, scale is variable.\nWall sections, scale is variable.\nSections and details, scale is variable.\nRoom finish schedule, scale is none.\n\nStructural drawings:\nSite plan asterisk, scale is one to two hundred to one to four hundred.\nFloor plan plus, scale is one to one hundred.\nSections and details, scale is variable.\n\nMechanical drawings:\nSite plan asterisk, scale is one to two hundred.\nFloor plan plus, scale is one to one hundred.\nSections and details, scale is variable.\n\nElectrical drawings:\nSite plan asterisk, scale is one to two hundred.\nFloor plan plus, scale is one to one hundred.\nSections and details, scale is variable.",
+                        "tag": "",
+                        "raw_source_text": "\nFor each type of drawing there is a default scale:Architectural drawings:\n\tSite plan*\tscale is: 1:200 to 1:400\n\tFloor plan+\tscale is: 1:100\n\tElevations\tscale is: 1:100\n\tBuilding section(s)\tscale is: Variable\n\tWall sections\tscale is: Variable\n\tSections and details\tscale is: Variable\n\tRoom finish schedule\tscale is: None\nStructural drawings:\n\tSite plan*\tscale is: 1:200 to 1:400\n\tFloor plan+\tscale is: 1:100\n\tSections and details\tscale is: Variable\nMechanical drawings:\n\tSite plan*\tscale is: 1:200\n\tFloor plan+\tscale is: 1:100\n\tSections and details\tscale is: Variable\nElectrical drawings:\n\tSite plan*\tscale is: 1:200\n\tFloor plan+\tscale is: 1:100\n\tSections and details\tscale is: Variable\n"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_02",
+                    "type": "note",
+                    "name": "identify views and schedules found in drawings - Segment 02",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "For the Location section, we have the following drawings: Survey, Plot, Grading, and Landscaping.\n\nDrawings not found in the Location section include: Foundation plan, Sections, Schedules, Site plan, Ceiling/lighting plan, Floor plans, Interior elevations, Millwork details, Elevations, Roof plan, Details, and Building sections.",
+                        "tag": "",
+                        "raw_source_text": "\n\n\nFor the Location section we have the following drawings: \n\tSurvey\n\tPlot\n\tGrading\n\tLandscaping\nDrawings NOT found in the Location section: \n\tFoundation plan\n\tSections\n\tSchedules\n\tSite plan\n\tCeiling/lighting plan\n\tFloor plans\n\tInterior elevations\n\tMillwork details\n\tElevations\n\tRoof plan\n\tDetails\n\tBuilding sections\n    "
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_03",
+                    "type": "note",
+                    "name": "identify views and schedules found in drawings - Segment 03",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "For the Architectural section, we have the following drawings: Site plan, Foundation plan, Floor plans, Roof plan, Elevations, Building sections, Sections, Details, Ceiling slash lighting plan, Interior elevations, Millwork details, Schedules.\n\nDrawings NOT found in the Architectural section: Plot, Grading, Landscaping, Survey.",
+                        "tag": "",
+                        "raw_source_text": "\nFor the Architectural section we have the following drawings: \n\tSite plan\n\tFoundation plan\n\tFloor plans\n\tRoof plan\n\tElevations\n\tBuilding sections\n\tSections\n\tDetails\n\tCeiling/lighting plan\n\tInterior elevations\n\tMillwork details\n\tSchedules\nDrawings NOT found in the Architectural section: \n\tPlot\n\tGrading\n\tLandscaping\n\tSurvey"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_04",
+                    "type": "note",
+                    "name": "identify views and schedules found in drawings - Segment 04",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "For the Structural section, we have the following drawings:\nSite plan.\nFoundation plan.\nFloor plans.\nRoof plan.\nBuilding sections.\nSections.\nDetails.\n\nDrawings NOT found in the Structural section:\nGrading.\nSchedules.\nPlot.\nCeiling slash lighting plan.\nSurvey.\nInterior elevations.\nMillwork details.\nElevations.\nLandscaping.",
+                        "tag": "",
+                        "raw_source_text": "\n\nFor the Structural section we have the following drawings: \n\tSite plan\n\tFoundation plan\n\tFloor plans\n\tRoof plan\n\tBuilding sections\n\tSections\n\tDetails\nDrawings NOT found in the Structural section: \n\tGrading\n\tSchedules\n\tPlot\n\tCeiling/lighting plan\n\tSurvey\n\tInterior elevations\n\tMillwork details\n\tElevations\n\tLandscaping"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_05",
+                    "type": "note",
+                    "name": "identify views and schedules found in drawings - Segment 05",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "For the Mechanical section, we have the following drawings: Site plan, Foundation plan, Floor plans, Sections, Details, Millwork details, and Schedules.\n\nDrawings normally not found in the Mechanical section include: Grading, Plot, Ceiling slash lighting plan, Survey, Interior elevations, Elevations, Roof plan, Building sections, and Landscaping.",
+                        "tag": "",
+                        "raw_source_text": "\n\nFor the Mechanical section we have the following drawings: \n\tSite plan\n\tFoundation plan\n\tFloor plans\n\tSections\n\tDetails\n\tMillwork details\n\tSchedules\nDrawings NOT found in the Mechanical section: \n\tGrading\n\tPlot\n\tCeiling/lighting plan\n\tSurvey\n\tInterior elevations\n\tElevations\n\tRoof plan\n\tBuilding sections\n\tLandscaping"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_06",
+                    "type": "note",
+                    "name": "identify views and schedules found in drawings - Segment 06",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "For the Electrical section, we have the following drawings: Site plan, Foundation plan, Floor plans, Sections, Details, Ceiling slash lighting plan, Interior elevations, and Schedules.\n\nDrawings not found in the Electrical section include: Grading, Plot, Millwork details, Survey, Elevations, Roof plan, Building sections, and Landscaping.",
+                        "tag": "",
+                        "raw_source_text": "\n\nFor the Electrical section we have the following drawings: \n\tSite plan\n\tFoundation plan\n\tFloor plans\n\tSections\n\tDetails\n\tCeiling/lighting plan\n\tInterior elevations\n\tSchedules\nDrawings NOT found in the Electrical section: \n\tGrading\n\tPlot\n\tMillwork details\n\tSurvey\n\tElevations\n\tRoof plan\n\tBuilding sections\n\tLandscaping\n    "
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_07",
+                    "type": "note",
+                    "name": "identify views and schedules found in drawings - Segment 07",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "Site plan.\n\nFound in four types: Architectural, Structural, Mechanical, and Electrical.\n\nArchitectural site plan, prefixed with Ay:\nEmphasizes survey slash lot data.\nAlso parking stalls and grade elevations.\n\nStructural site plan:\nGrading of the site, as well as types of surfaces, such as gravel or pavement.\n\nMechanical site plan:\nIncludes details such as locations of services, such as sewer, water, and gas.\n\nElectrical site plan:\nLocation and type of electrical service.\nParking receptacles.\nSigns and outdoor lights.",
+                        "tag": "",
+                        "raw_source_text": "\n\nSite plan\n  Found in (4): Architectural, Structural, Mechanical, Electrical\n\narchitectual Site plan prefixed with A:\n    emphasise survey/lot data\n    also parking stalls and grade elevations\n\nstructural site plan:\n    grading of the site, as well as types of surfaces, such as gravel or pavement\n\nmechanical site plan:\n    incliudes details such as locations of services such as sewer, water, gas.\n\nElectrical site plan:\n    location and type of electrical service\n    parking receptacles\n    signs and outdoor lights\n\n\n"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_08",
+                    "type": "note",
+                    "name": "identify views and schedules found in drawings - Segment 08",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "Floor plans:\nFound in four types: Architectural, Structural, Mechanical, and Electrical.\n\nArchitectural floor plans:\nThese include all floors for the building. They indicate the location and size of windows and doors. In a construction print, it is more detailed and identifies dimensions, rooms, and building materials.\n\nStructural floor plans:\nThese include all floors, as well as the foundation plan and roof plan. They show the size and location of structural members. They describe concrete slabs to be poured. Truss and joint layouts are included in these drawings.\n\nMechanical floor plans:\nThese include all floors of the building. They also include the foundation and roof, if applicable. They show the size and general location of plumbing, heating, air conditioning, as well as ventilation. Depending on complexity, the plans may be split into more disciplines, such as plumbing, or ventilation, et cetera.\n\nElectrical floor plans:\nThese floor plans will include all floors of the building. They are often split into lighting and power plans. Lighting plans often show reflected ceiling plans.",
+                        "tag": "",
+                        "raw_source_text": "\nfloor plans:\n  Found in (4): Architectural, Structural, Mechanical, Electrical\n\nArchitectural floor plans - \n    includes all floors for the building\n    indicate the location, size of windows, doors - in a construction print is more detailed and identifies dimensions, rooms, building materials.\n\nStructural floor plans\n    all floors, as well as foundation plan and roof plan\n    show size and location of structural members\n    describe concrete slabs to be poured\n    truss and joint layout are included in these drawings\n\nmechanical floor plans\n    all floors of the building \n    foundation and roof (if applicable)\n    shows size and general location of plumbing heating air conditioning as well as ventilation\n    depending on complexity - the plans may be split into more disciplines - plumbing - ventilations etc.\n\nElectrical\n    Floor plans will include all floors of the building \n    often split into lighting and power plans.\n    lighting plans (reflected \n\n\n\n"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_09",
+                    "type": "note",
+                    "name": "identify views and schedules found in drawings - Segment 09",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "Sections and Details.\n\nSections are found in four areas: Architectural, Structural, Mechanical, and Electrical.\n\nArchitectural sections provide details of construction for specific locations with respect to the construction of the building and its necessary components.\n\nStructural sections may also include outdoor structures, such as retaining walls.\n\nMechanical sections detail the mechanical requirements of building components, parts, or assemblies as installed in a location.\n\nElectrical sections include single line diagrams for service and distribution of electrical power. An electrical detail or section may show the layout and connection of equipment in an an electrical room. Details of luminaires, receptacles, or equipment installations may be shown.",
+                        "tag": "",
+                        "raw_source_text": "\nSections and Details\n Sections\n  Found in (4): Architectural, Structural, Mechanical, Electrical\n\nArchitectual: details of construction for specific locations with respect to the construction of the building and it's necessary components.\n\nStructural\n    may also include outdoor structures such as retaining walls.\n\nMechanical\n    mechanical requirements of building components, Parts or assemblies as installed in a location.\n\nElectrical\n    Single Line diagrams for service and distribution of electrical power. An electrical detail or section may show the layout and connection of equipment in an electrical room. Details of luminares, receptacles, or equipment installations may be shown.\n\n"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_10",
+                    "type": "note",
+                    "name": "identify views and schedules found in drawings - Segment 10",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "Schedules.\n\nFound in three categories: Architectural, Mechanical, Electrical. A table or list of related items, presented in a clear, concise, convenient manner. Lists of materials and equipment used.\n\nArchitectural Schedules:\nDoor and window schedule.\nRoom finish schedule. If you want to know how deep a box can be from the wall, this is where you'd look.\n\nMechanical Schedules:\nGlossed over.\n\nElectrical Schedules:\nLuminaire or lamp schedule.\nMotor and motor starter schedules.\nPanel schedule.",
+                        "tag": "",
+                        "raw_source_text": "\nSchedules\n  Found in (3): Architectural, Mechanical, Electrical\n    A table or list of related items presented in clear, concise, conveninent manner.\n    Lists of materials, equipment used\n\nArchitectual Schedules:\n    door and window schedule\n    room finish schedule If you want to know how deep a box can be from the wall...\n\nMechanical Schedules:\n    glossed over\n\nElectrical Schedules:\n    luninair or lamp schedule.\n    motor and motor starter schedules\n    panel schedule\n\n"
+                    },
+                    "children": []
+                },
+                {
+                    "id": "note_11",
+                    "type": "note",
+                    "name": "identify views and schedules found in drawings - Segment 11",
+                    "make_audio": true,
+                    "metadata": {
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "Floor plans are found in four categories: Architectural, Structural, Mechanical, and Electrical.\n\nArchitectural floor plans include all floors for the building. They indicate the location and size of windows and doors. In a construction print, they are more detailed and identify dimensions, rooms, and building materials.\n\nStructural floor plans include all floors, as well as foundation plans and roof plans. They show the size and location of structural members. They describe concrete slabs to be poured. Truss and joint layouts are included in these drawings.\n\nMechanical floor plans include all floors of the building, and foundation and roof plans, if applicable. They show the size and general location of plumbing, heating, air conditioning, as well as ventilation. Depending on complexity, the plans may be split into more disciplines, such as plumbing, ventilation, et cetera.\n\nElectrical floor plans will include all floors of the building. They are often split into lighting and power plans. Lighting plans.",
+                        "tag": "",
+                        "raw_source_text": "\nfloor plans:\n  Found in (4): Architectural, Structural, Mechanical, Electrical\n\nArchitectural floor plans - \n    includes all floors for the building\n    indicate the location, size of windows, doors - in a construction print is more detailed and identifies dimensions, rooms, building materials.\n\nStructural floor plans\n    all floors, as well as foundation plan and roof plan\n    show size and location of structural members\n    describe concrete slabs to be poured\n    truss and joint layout are included in these drawings\n\nmechanical floor plans\n    all floors of the building \n    foundation and roof (if applicable)\n    shows size and general location of plumbing heating air conditioning as well as ventilation\n    depending on complexity - the plans may be split into more disciplines - plumbing - ventilations etc.\n\nElectrical\n    Floor plans will include all floors of the building \n    often split into lighting and power plans.\n    lighting plans (reflected \n\n"
+                    },
+                    "children": []
+                }
+            ]
+        }
+    ]
+}
