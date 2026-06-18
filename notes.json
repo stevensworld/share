@@ -1,7 +1,7 @@
 {
     "id": "mod_01",
     "type": "module",
-    "name": "Electrical Systems",
+    "name": "030205jdrawings and plans",
     "metadata": {
         "module_id": "mod_01",
         "module_objective": "0"
@@ -10,7 +10,7 @@
         {
             "id": "obj_01",
             "type": "objective",
-            "name": "Objective 1",
+            "name": "identify views and schedules found in drawings",
             "metadata": {
                 "description": "Initial system objective."
             },
@@ -18,312 +18,143 @@
                 {
                     "id": "note_01",
                     "type": "note",
-                    "name": "Objective 1 - Segment 01",
+                    "name": "identify views and schedules found in drawings - Segment 01",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Information found in specifications forms a part of a legal contract between the parties involved.",
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "For each type of drawing, there is a default scale.\n\nArchitectural drawings:\nSite plan asterisk, scale is one to two hundred to one to four hundred.\nFloor plan plus, scale is one to one hundred.\nElevations, scale is one to one hundred.\nBuilding sections, scale is variable.\nWall sections, scale is variable.\nSections and details, scale is variable.\nRoom finish schedule, scale is none.\n\nStructural drawings:\nSite plan asterisk, scale is one to two hundred to one to four hundred.\nFloor plan plus, scale is one to one hundred.\nSections and details, scale is variable.\n\nMechanical drawings:\nSite plan asterisk, scale is one to two hundred.\nFloor plan plus, scale is one to one hundred.\nSections and details, scale is variable.\n\nElectrical drawings:\nSite plan asterisk, scale is one to two hundred.\nFloor plan plus, scale is one to one hundred.\nSections and details, scale is variable.",
                         "tag": "",
-                        "raw_source_text": "\ninformation found in specifications forms a part of a legal contract between the parties involved.\n "
+                        "raw_source_text": "\nFor each type of drawing there is a default scale:Architectural drawings:\n\tSite plan*\tscale is: 1:200 to 1:400\n\tFloor plan+\tscale is: 1:100\n\tElevations\tscale is: 1:100\n\tBuilding section(s)\tscale is: Variable\n\tWall sections\tscale is: Variable\n\tSections and details\tscale is: Variable\n\tRoom finish schedule\tscale is: None\nStructural drawings:\n\tSite plan*\tscale is: 1:200 to 1:400\n\tFloor plan+\tscale is: 1:100\n\tSections and details\tscale is: Variable\nMechanical drawings:\n\tSite plan*\tscale is: 1:200\n\tFloor plan+\tscale is: 1:100\n\tSections and details\tscale is: Variable\nElectrical drawings:\n\tSite plan*\tscale is: 1:200\n\tFloor plan+\tscale is: 1:100\n\tSections and details\tscale is: Variable\n"
                     },
                     "children": []
                 },
                 {
                     "id": "note_02",
                     "type": "note",
-                    "name": "Objective 1 - Segment 02",
+                    "name": "identify views and schedules found in drawings - Segment 02",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Specifications tell how the work is to be done.",
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "For the Location section, we have the following drawings: Survey, Plot, Grading, and Landscaping.\n\nDrawings not found in the Location section include: Foundation plan, Sections, Schedules, Site plan, Ceiling/lighting plan, Floor plans, Interior elevations, Millwork details, Elevations, Roof plan, Details, and Building sections.",
                         "tag": "",
-                        "raw_source_text": "\nspecifications tell how the work is to be done\n "
+                        "raw_source_text": "\n\n\nFor the Location section we have the following drawings: \n\tSurvey\n\tPlot\n\tGrading\n\tLandscaping\nDrawings NOT found in the Location section: \n\tFoundation plan\n\tSections\n\tSchedules\n\tSite plan\n\tCeiling/lighting plan\n\tFloor plans\n\tInterior elevations\n\tMillwork details\n\tElevations\n\tRoof plan\n\tDetails\n\tBuilding sections\n    "
                     },
                     "children": []
                 },
                 {
                     "id": "note_03",
                     "type": "note",
-                    "name": "Objective 1 - Segment 03",
+                    "name": "identify views and schedules found in drawings - Segment 03",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Prints show where it is to be done.",
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "For the Architectural section, we have the following drawings: Site plan, Foundation plan, Floor plans, Roof plan, Elevations, Building sections, Sections, Details, Ceiling slash lighting plan, Interior elevations, Millwork details, Schedules.\n\nDrawings NOT found in the Architectural section: Plot, Grading, Landscaping, Survey.",
                         "tag": "",
-                        "raw_source_text": "\nprints show where it is to be done.\n "
+                        "raw_source_text": "\nFor the Architectural section we have the following drawings: \n\tSite plan\n\tFoundation plan\n\tFloor plans\n\tRoof plan\n\tElevations\n\tBuilding sections\n\tSections\n\tDetails\n\tCeiling/lighting plan\n\tInterior elevations\n\tMillwork details\n\tSchedules\nDrawings NOT found in the Architectural section: \n\tPlot\n\tGrading\n\tLandscaping\n\tSurvey"
                     },
                     "children": []
                 },
                 {
                     "id": "note_04",
                     "type": "note",
-                    "name": "Objective 1 - Segment 04",
+                    "name": "identify views and schedules found in drawings - Segment 04",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "The information in specifications and prints is intended to enhance and supplement, not overlap.",
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "For the Structural section, we have the following drawings:\nSite plan.\nFoundation plan.\nFloor plans.\nRoof plan.\nBuilding sections.\nSections.\nDetails.\n\nDrawings NOT found in the Structural section:\nGrading.\nSchedules.\nPlot.\nCeiling slash lighting plan.\nSurvey.\nInterior elevations.\nMillwork details.\nElevations.\nLandscaping.",
                         "tag": "",
-                        "raw_source_text": "\nthe information in specifications and prints is intended to enhance and supplement - not overlap\n "
+                        "raw_source_text": "\n\nFor the Structural section we have the following drawings: \n\tSite plan\n\tFoundation plan\n\tFloor plans\n\tRoof plan\n\tBuilding sections\n\tSections\n\tDetails\nDrawings NOT found in the Structural section: \n\tGrading\n\tSchedules\n\tPlot\n\tCeiling/lighting plan\n\tSurvey\n\tInterior elevations\n\tMillwork details\n\tElevations\n\tLandscaping"
                     },
                     "children": []
                 },
                 {
                     "id": "note_05",
                     "type": "note",
-                    "name": "Objective 1 - Segment 05",
+                    "name": "identify views and schedules found in drawings - Segment 05",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Construction Specifications Institute MasterFormat.",
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "For the Mechanical section, we have the following drawings: Site plan, Foundation plan, Floor plans, Sections, Details, Millwork details, and Schedules.\n\nDrawings normally not found in the Mechanical section include: Grading, Plot, Ceiling slash lighting plan, Survey, Interior elevations, Elevations, Roof plan, Building sections, and Landscaping.",
                         "tag": "",
-                        "raw_source_text": "\ncontruction specifications institute masterformat\n "
+                        "raw_source_text": "\n\nFor the Mechanical section we have the following drawings: \n\tSite plan\n\tFoundation plan\n\tFloor plans\n\tSections\n\tDetails\n\tMillwork details\n\tSchedules\nDrawings NOT found in the Mechanical section: \n\tGrading\n\tPlot\n\tCeiling/lighting plan\n\tSurvey\n\tInterior elevations\n\tElevations\n\tRoof plan\n\tBuilding sections\n\tLandscaping"
                     },
                     "children": []
                 },
                 {
                     "id": "note_06",
                     "type": "note",
-                    "name": "Objective 1 - Segment 06",
+                    "name": "identify views and schedules found in drawings - Segment 06",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Specifications are written to solidify how, where, when, type, and requirements of work.",
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "For the Electrical section, we have the following drawings: Site plan, Foundation plan, Floor plans, Sections, Details, Ceiling slash lighting plan, Interior elevations, and Schedules.\n\nDrawings not found in the Electrical section include: Grading, Plot, Millwork details, Survey, Elevations, Roof plan, Building sections, and Landscaping.",
                         "tag": "",
-                        "raw_source_text": "\nspecifications are written to solidifty how, where, when, type and requirements of work\n "
+                        "raw_source_text": "\n\nFor the Electrical section we have the following drawings: \n\tSite plan\n\tFoundation plan\n\tFloor plans\n\tSections\n\tDetails\n\tCeiling/lighting plan\n\tInterior elevations\n\tSchedules\nDrawings NOT found in the Electrical section: \n\tGrading\n\tPlot\n\tMillwork details\n\tSurvey\n\tElevations\n\tRoof plan\n\tBuilding sections\n\tLandscaping\n    "
                     },
                     "children": []
                 },
                 {
                     "id": "note_07",
                     "type": "note",
-                    "name": "Objective 1 - Segment 07",
+                    "name": "identify views and schedules found in drawings - Segment 07",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Legal and insurance documents, who supplies equipment and materials, quality of work, installation methods, when drawings are needed, test requirements, environmental conditions, allowances for future needs.",
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "Site plan.\n\nFound in four types: Architectural, Structural, Mechanical, and Electrical.\n\nArchitectural site plan, prefixed with Ay:\nEmphasizes survey slash lot data.\nAlso parking stalls and grade elevations.\n\nStructural site plan:\nGrading of the site, as well as types of surfaces, such as gravel or pavement.\n\nMechanical site plan:\nIncludes details such as locations of services, such as sewer, water, and gas.\n\nElectrical site plan:\nLocation and type of electrical service.\nParking receptacles.\nSigns and outdoor lights.",
                         "tag": "",
-                        "raw_source_text": "\nlegal and insurance docs, who supplies equipment and materials, quality of work, installation methods, when drawings are needed, test requirements, environmental conditions, allowances for future needs.\n "
+                        "raw_source_text": "\n\nSite plan\n  Found in (4): Architectural, Structural, Mechanical, Electrical\n\narchitectual Site plan prefixed with A:\n    emphasise survey/lot data\n    also parking stalls and grade elevations\n\nstructural site plan:\n    grading of the site, as well as types of surfaces, such as gravel or pavement\n\nmechanical site plan:\n    incliudes details such as locations of services such as sewer, water, gas.\n\nElectrical site plan:\n    location and type of electrical service\n    parking receptacles\n    signs and outdoor lights\n\n\n"
                     },
                     "children": []
                 },
                 {
                     "id": "note_08",
                     "type": "note",
-                    "name": "Objective 1 - Segment 08",
+                    "name": "identify views and schedules found in drawings - Segment 08",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Types of materials, color of materials, fixtures, and specifications are used to communicate the material to the builders.",
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "Floor plans:\nFound in four types: Architectural, Structural, Mechanical, and Electrical.\n\nArchitectural floor plans:\nThese include all floors for the building. They indicate the location and size of windows and doors. In a construction print, it is more detailed and identifies dimensions, rooms, and building materials.\n\nStructural floor plans:\nThese include all floors, as well as the foundation plan and roof plan. They show the size and location of structural members. They describe concrete slabs to be poured. Truss and joint layouts are included in these drawings.\n\nMechanical floor plans:\nThese include all floors of the building. They also include the foundation and roof, if applicable. They show the size and general location of plumbing, heating, air conditioning, as well as ventilation. Depending on complexity, the plans may be split into more disciplines, such as plumbing, or ventilation, et cetera.\n\nElectrical floor plans:\nThese floor plans will include all floors of the building. They are often split into lighting and power plans. Lighting plans often show reflected ceiling plans.",
                         "tag": "",
-                        "raw_source_text": "\ntypes of materials, color of materials, fixtures, specificatiois are used to communicate thie material to the builders. "
+                        "raw_source_text": "\nfloor plans:\n  Found in (4): Architectural, Structural, Mechanical, Electrical\n\nArchitectural floor plans - \n    includes all floors for the building\n    indicate the location, size of windows, doors - in a construction print is more detailed and identifies dimensions, rooms, building materials.\n\nStructural floor plans\n    all floors, as well as foundation plan and roof plan\n    show size and location of structural members\n    describe concrete slabs to be poured\n    truss and joint layout are included in these drawings\n\nmechanical floor plans\n    all floors of the building \n    foundation and roof (if applicable)\n    shows size and general location of plumbing heating air conditioning as well as ventilation\n    depending on complexity - the plans may be split into more disciplines - plumbing - ventilations etc.\n\nElectrical\n    Floor plans will include all floors of the building \n    often split into lighting and power plans.\n    lighting plans (reflected \n\n\n\n"
                     },
                     "children": []
                 },
                 {
                     "id": "note_09",
                     "type": "note",
-                    "name": "Objective 1 - Segment 09",
+                    "name": "identify views and schedules found in drawings - Segment 09",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "For smaller projects, this information can be found on the blueprints.",
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "Sections and Details.\n\nSections are found in four areas: Architectural, Structural, Mechanical, and Electrical.\n\nArchitectural sections provide details of construction for specific locations with respect to the construction of the building and its necessary components.\n\nStructural sections may also include outdoor structures, such as retaining walls.\n\nMechanical sections detail the mechanical requirements of building components, parts, or assemblies as installed in a location.\n\nElectrical sections include single line diagrams for service and distribution of electrical power. An electrical detail or section may show the layout and connection of equipment in an an electrical room. Details of luminaires, receptacles, or equipment installations may be shown.",
                         "tag": "",
-                        "raw_source_text": "\nfor smaller projects this information can be found on the blue prints\n"
+                        "raw_source_text": "\nSections and Details\n Sections\n  Found in (4): Architectural, Structural, Mechanical, Electrical\n\nArchitectual: details of construction for specific locations with respect to the construction of the building and it's necessary components.\n\nStructural\n    may also include outdoor structures such as retaining walls.\n\nMechanical\n    mechanical requirements of building components, Parts or assemblies as installed in a location.\n\nElectrical\n    Single Line diagrams for service and distribution of electrical power. An electrical detail or section may show the layout and connection of equipment in an electrical room. Details of luminares, receptacles, or equipment installations may be shown.\n\n"
                     },
                     "children": []
                 },
                 {
                     "id": "note_10",
                     "type": "note",
-                    "name": "Objective 1 - Segment 10",
+                    "name": "identify views and schedules found in drawings - Segment 10",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Describe the organization of specifications.",
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "Schedules.\n\nFound in three categories: Architectural, Mechanical, Electrical. A table or list of related items, presented in a clear, concise, convenient manner. Lists of materials and equipment used.\n\nArchitectural Schedules:\nDoor and window schedule.\nRoom finish schedule. If you want to know how deep a box can be from the wall, this is where you'd look.\n\nMechanical Schedules:\nGlossed over.\n\nElectrical Schedules:\nLuminaire or lamp schedule.\nMotor and motor starter schedules.\nPanel schedule.",
                         "tag": "",
-                        "raw_source_text": "\ndescribe the organization of specifications\n"
+                        "raw_source_text": "\nSchedules\n  Found in (3): Architectural, Mechanical, Electrical\n    A table or list of related items presented in clear, concise, conveninent manner.\n    Lists of materials, equipment used\n\nArchitectual Schedules:\n    door and window schedule\n    room finish schedule If you want to know how deep a box can be from the wall...\n\nMechanical Schedules:\n    glossed over\n\nElectrical Schedules:\n    luninair or lamp schedule.\n    motor and motor starter schedules\n    panel schedule\n\n"
                     },
                     "children": []
                 },
                 {
                     "id": "note_11",
                     "type": "note",
-                    "name": "Objective 1 - Segment 11",
+                    "name": "identify views and schedules found in drawings - Segment 11",
                     "make_audio": true,
                     "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "MasterFormat includes fifty divisions.",
+                        "topic": "identify views and schedules found in drawings",
+                        "text_content": "Floor plans are found in four categories: Architectural, Structural, Mechanical, and Electrical.\n\nArchitectural floor plans include all floors for the building. They indicate the location and size of windows and doors. In a construction print, they are more detailed and identify dimensions, rooms, and building materials.\n\nStructural floor plans include all floors, as well as foundation plans and roof plans. They show the size and location of structural members. They describe concrete slabs to be poured. Truss and joint layouts are included in these drawings.\n\nMechanical floor plans include all floors of the building, and foundation and roof plans, if applicable. They show the size and general location of plumbing, heating, air conditioning, as well as ventilation. Depending on complexity, the plans may be split into more disciplines, such as plumbing, ventilation, et cetera.\n\nElectrical floor plans will include all floors of the building. They are often split into lighting and power plans. Lighting plans.",
                         "tag": "",
-                        "raw_source_text": "\nmasterformat includes 50 divisions\n"
-                    },
-                    "children": []
-                },
-                {
-                    "id": "note_12",
-                    "type": "note",
-                    "name": "Objective 1 - Segment 12",
-                    "make_audio": true,
-                    "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Divisions have a standardized order.",
-                        "tag": "",
-                        "raw_source_text": "\ndivisions have a standardized order\n"
-                    },
-                    "children": []
-                },
-                {
-                    "id": "note_13",
-                    "type": "note",
-                    "name": "Objective 1 - Segment 13",
-                    "make_audio": true,
-                    "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Related units of information form sections within divisions.",
-                        "tag": "",
-                        "raw_source_text": "\nrelated units of information form sections within divisions\n"
-                    },
-                    "children": []
-                },
-                {
-                    "id": "note_14",
-                    "type": "note",
-                    "name": "Objective 1 - Segment 14",
-                    "make_audio": true,
-                    "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Know the facility services group.",
-                        "tag": "",
-                        "raw_source_text": "\nknow the facility services group.\n"
-                    },
-                    "children": []
-                },
-                {
-                    "id": "note_15",
-                    "type": "note",
-                    "name": "Objective 1 - Segment 15",
-                    "make_audio": true,
-                    "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Division numbers:\nOne, general requirements.\nTwo, existing conditions.\nThree, concrete.\nFour, masonry.\nFive, metals.\nSix, wood, plastics, composites.\nSeven, thermal and moisture protection requirements.\nEight, openings.\nNine, finishes.\nTen, specialties.",
-                        "tag": "",
-                        "raw_source_text": "\ndivision numbers: \none - general requirements\ntwo - existing conditions\nthree - concrete\nfour - masonry\nfive - metals\nsix - wood, plastics, composites\nseven - thermal and moisture protection requirements\neight - openings\nnine - finishes\nten - specialties\n"
-                    },
-                    "children": []
-                },
-                {
-                    "id": "note_16",
-                    "type": "note",
-                    "name": "Objective 1 - Segment 16",
-                    "make_audio": true,
-                    "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Eleven, equipment.\nTwelve, furnishings.\nThirteen, special construction.\nFourteen, conveying systems.\nTwenty-one, fire suppression.\nTwenty-two, plumbing.\nTwenty-three, heating, ventilation, and air conditioning.\nTwenty-five, integrated automation.\nTwenty-six, Electrical.",
-                        "tag": "",
-                        "raw_source_text": "\neleven, equipment\ntwelve, furnishings\nthirteen, special construction\nfourteen, conveying systems\ntwenty one: fire suppression\ntwenty two: plumbing\ntwenty three: heating ventilation and air conditioning\ntwenty five: integrated automation\ntwenty six: Electrica\n"
-                    },
-                    "children": []
-                },
-                {
-                    "id": "note_17",
-                    "type": "note",
-                    "name": "Objective 1 - Segment 17",
-                    "make_audio": true,
-                    "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Common electrical sections for division twenty six.",
-                        "tag": "",
-                        "raw_source_text": "\ncommon electrical section sections for division twenty six.\n"
-                    },
-                    "children": []
-                },
-                {
-                    "id": "note_18",
-                    "type": "note",
-                    "name": "Objective 1 - Segment 18",
-                    "make_audio": true,
-                    "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Twenty six, zero one, operation and maintenance.\nTwenty six, zero five, common work results.\nTwenty six, zero six, schedules for electrical.\nTwenty six, zero nine, instrumentation and control for electrical systems.\nTwenty six, ten, medium voltage electrical distribution.\nTwenty six, twenty, low voltage electrical distribution.\nTwenty six, thirty, facility electrical power generating and storing equipment.\nTwenty six, forty, electrical protection.\nTwenty six, fifty, lighting.",
-                        "tag": "",
-                        "raw_source_text": "\ntwenty six - zero one operation and maintenence \ntwenty six - zero five common work results\ntwenty six - zero six schedules for electrical\ntwenty six - zero nine instrumentation and control for electrical systems\ntwenty six - ten medium voltage electrical distribution\ntwenty six - twenty low voltage electrical distribution\ntwenty six - thirty facility electrical power generating and storing equipment\ntwenty six - fourty electrical protection\ntwenty six - fifty lighting\n"
-                    },
-                    "children": []
-                },
-                {
-                    "id": "note_19",
-                    "type": "note",
-                    "name": "Objective 1 - Segment 19",
-                    "make_audio": true,
-                    "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "When locating items, use the numbers, which are the division numbers, within the table of contents to select a section. Pages are ordered with division, section, and subsections. Or, you can picture the three hyphenated numbers as: level one, Division; level two, Section; level three, Section.",
-                        "tag": "",
-                        "raw_source_text": "\nwhen locating items use the numbers which are the division numbers, within the table of contents to select a section. pages are ordered with division section and subsections or you can picture the three hyphenated numbers as level one: Division level two section, level three: section\n"
-                    },
-                    "children": []
-                },
-                {
-                    "id": "note_20",
-                    "type": "note",
-                    "name": "Objective 1 - Segment 20",
-                    "make_audio": true,
-                    "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Sometimes, a third section delimiter is used. This would be for division, section, section, section, and the trailing section number will be two digits.",
-                        "tag": "",
-                        "raw_source_text": "\nSometime a third sectioin delimeter is used.  Division section section section - and trailing section number fill be two digits.\n"
-                    },
-                    "children": []
-                },
-                {
-                    "id": "note_21",
-                    "type": "note",
-                    "name": "Objective 1 - Segment 21",
-                    "make_audio": true,
-                    "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "A fourth delimeter, so five addressable components can trail as an alphanumeric value.",
-                        "tag": "",
-                        "raw_source_text": "\nA fourth delimeter so five addressible components - can trail as an alphanumeric value\n"
-                    },
-                    "children": []
-                },
-                {
-                    "id": "note_22",
-                    "type": "note",
-                    "name": "Objective 1 - Segment 22",
-                    "make_audio": true,
-                    "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Alphanumeric numbers are used within working groups, are for internal use only.",
-                        "tag": "",
-                        "raw_source_text": "\nalphanumeric numbers are used within working groups, are for internal use only\n"
-                    },
-                    "children": []
-                },
-                {
-                    "id": "note_23",
-                    "type": "note",
-                    "name": "Objective 1 - Segment 23",
-                    "make_audio": true,
-                    "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "Each of the most specific sections are broken down into three parts: articles, paragraphs, and sub-paragraphs.",
-                        "tag": "",
-                        "raw_source_text": "\neach of the most specific sections are broken down into three parts, articles, paragraphs, and sub-paragraphs.\n"
-                    },
-                    "children": []
-                },
-                {
-                    "id": "note_24",
-                    "type": "note",
-                    "name": "Objective 1 - Segment 24",
-                    "make_audio": true,
-                    "metadata": {
-                        "topic": "Objective 1",
-                        "text_content": "For example, General, Product, Execution. General describes scope of work. While Product identifies types of material and its handling requirements, finally, execution describes how materials and components are to be installed and assembled.",
-                        "tag": "",
-                        "raw_source_text": "\nex: General, Product, Execution. General describes scope of work. While Product identifies types of material and it's handling requirements, finaly execution describes how materials and components are to be installed and assembled.\n"
+                        "raw_source_text": "\nfloor plans:\n  Found in (4): Architectural, Structural, Mechanical, Electrical\n\nArchitectural floor plans - \n    includes all floors for the building\n    indicate the location, size of windows, doors - in a construction print is more detailed and identifies dimensions, rooms, building materials.\n\nStructural floor plans\n    all floors, as well as foundation plan and roof plan\n    show size and location of structural members\n    describe concrete slabs to be poured\n    truss and joint layout are included in these drawings\n\nmechanical floor plans\n    all floors of the building \n    foundation and roof (if applicable)\n    shows size and general location of plumbing heating air conditioning as well as ventilation\n    depending on complexity - the plans may be split into more disciplines - plumbing - ventilations etc.\n\nElectrical\n    Floor plans will include all floors of the building \n    often split into lighting and power plans.\n    lighting plans (reflected \n\n"
                     },
                     "children": []
                 }
